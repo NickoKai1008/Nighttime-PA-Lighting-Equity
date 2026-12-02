@@ -1,0 +1,5 @@
+# Data availability
+
+Access to the original Strava records is governed by the agreement for Australian Research Council Linkage Project LP190100089. Access to the original SDGSAT-1 imagery is governed by the agreement with the International Research Centre of Big Data for Sustainable Development Goals (CBAS).
+
+The repository includes [city indicators](data_public/01_city_metadata/), a [sample of grid-level covariates](data_public/02_built_environment_200m/), and the source tables for the [available figure panels](Figure_code/README.md). The [Fig. 3 data](Figure_code/Fig3_nonlinear_curve_onset/data/) include fitted values by radiance, sex and land use, onset estimates by bootstrap draw and land-use totals. The [Fig. 4a model inputs](Figure_code/Fig4_forestplot_sensitive_plot/model/data/) include prepared nighttime counts and covariates for all 25 cities. The [Fig. 5 data](Figure_code/Fig5_longitudinal_comparison/data/) include project-level contrasts, spatial placebo estimates and model summaries.

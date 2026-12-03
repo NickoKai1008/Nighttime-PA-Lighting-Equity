@@ -42,3 +42,7 @@ python Figure_code/main.py
 The Hong Kong calculation gives 61.26 additional women's activity records per 200-m cell (95% CI 14.06–108.47) for the night-minus-day contrast, with an empirical P value of 0.006 from 2,000 matched spatial placebo estimates. The four-city slopes, including the women-minus-men difference, are provided in the [Fig. 5g source table](Figure_code/Fig5_longitudinal_comparison/data/g_slopes.csv).
 
 To refit Fig. 4a, run `Rscript --vanilla Figure_code/Fig4_forestplot_sensitive_plot/model/fit.R` from the repository root with [R and mgcv](environment/R_environment_requirements.md) installed. The script uses 2,800,643 nighttime grid-days and checks its 62 coefficient estimates against the panel's source table. For other outputs, see the [figure guide](Figure_code/README.md) and [data availability statement](DATA_AVAILABILITY.md).
+
+
+## 200-m grid covariate
+Please see https://zenodo.org/records/20805360?preview=1&token=eyJhbGciOiJIUzUxMiIsImlhdCI6MTc4MjE3ODAxMywiZXhwIjoxNzk4NzYxNTk5fQ.eyJpZCI6IjhlOTA5MmY0LTIyODktNGExMS1hYjZmLWRiMmM0NDhkNzJjZSIsImRhdGEiOnt9LCJyYW5kb20iOiIzYTA1NzUxZmE1NzY1NDc4YTBiMzRkYzRjNGI0ZGZiOSJ9.nOQqTa9y-i3wfHBEcRII4puZMOA-NYpp0uFFCFwIhGyUOyN6Jn77gn-rX30LEP8ocLGFtpME5qgfQB93DRz3Kg 

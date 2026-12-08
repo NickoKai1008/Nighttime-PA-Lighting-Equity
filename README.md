@@ -51,4 +51,4 @@ To analyse other fitted curves, use the columns and radiance units in the [Fig. 
 
 ## 200-m grid covariates
 
-The [public sample](data_public/02_built_environment_200m/grid_covariates_200m_public_sample.csv) contains 500 Auckland grid cells. Reviewers can access the street-environment atlas and additional grid data through the Zenodo preview link supplied to the journal.
+The [public sample](data_public/02_built_environment_200m/grid_covariates_200m_public_sample.csv) contains 500 Auckland grid cells. Reviewers can access the street-environment atlas and additional grid data through the Zenodo preview link supplied to the journal by https://zenodo.org/records/20805360?preview=1&token=eyJhbGciOiJIUzUxMiIsImlhdCI6MTc4MjE3ODAxMywiZXhwIjoxNzk4NzYxNTk5fQ.eyJpZCI6IjhlOTA5MmY0LTIyODktNGExMS1hYjZmLWRiMmM0NDhkNzJjZSIsImRhdGEiOnt9LCJyYW5kb20iOiIzYTA1NzUxZmE1NzY1NDc4YTBiMzRkYzRjNGI0ZGZiOSJ9.nOQqTa9y-i3wfHBEcRII4puZMOA-NYpp0uFFCFwIhGyUOyN6Jn77gn-rX30LEP8ocLGFtpME5qgfQB93DRz3Kg.
